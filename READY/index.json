@@ -1,11 +1,7 @@
 {
- "posters": [
-  {
-   "id": "2027-01-11-prada",
-   "v": "bc75f2191a9056b0"
-  }
- ],
+ "posters": [],
  "removed": [
-  "2027-01-11-louboutin"
+  "2027-01-11-louboutin",
+  "2027-01-11-prada"
  ]
 }
