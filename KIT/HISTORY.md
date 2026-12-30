@@ -14,7 +14,6 @@
 | 2027-01-08 | men | Dior T-shirt | wife takes his shirt to sleep in | torso close up, no face | pexels 36043557 | luxury style, Koulen | on paper versus really |
 | 2027-01-09 | women | Prada Cahier bag | tiny bag, lipstick goes in boyfriend's pocket | bag on blue satin, text at the top | pexels 21357583 | luxury style, Koulen | voice of the product |
 | 2027-01-10 | men | Gucci crossbody bag | bought a bag to stop losing keys, now can't find the bag | man's torso with bag, garden light | pexels 17087354 | luxury style, Koulen | plot twist |
-| 2027-01-11 | women | Christian Louboutin red-sole heels | weddings, walks in like a star and walks out like a duck | dark photo of feet stepping in heels on wood floor, red sole | pexels 14922784 | luxury style, Koulen | apology letter (to her feet) |
 | not used, brand not allowed | men | Balenciaga sweatshirt | weather, 35 degrees | weather app | pexels 6342782 | melting heat and ice | weather forecast |
 | held back (money) | - | Celine, Versace, Louboutin, Prada, Saint Laurent "Salary Lost" | money | receipt, eye chart, stock chart, maths test, movie poster | | plain |  |
 | not used, owner didn't like it | women | Saint Laurent quilted bag | New Year countdown, bag is ready but owner needs 5 more minutes | countdown clock over photo | pexels 12901685 | sparkler light-writing, gold | timeline with clock times |
@@ -25,3 +24,4 @@
 | not used, owner didn't like it | men | Burberry coat | 25 degrees but dressed for London | full-size fashion photo | pexels 12056628 | knitted wool | dictionary entry |
 | not used, brand not allowed | men | Balenciaga Runner sneakers | 0 km joke | painted 0 on clay | pexels 16207401 | luxury style | - |
 | not used, brand not allowed | men | Dolce & Gabbana sneakers | sent for tomatoes, came back with red shoes (joke may be reused with an allowed red product) | shop shelf | pexels 2300334 | luxury style | shopping list |
+| not used, owner feared bad criticism | women | Christian Louboutin red-sole heels | weddings, walks in like a star and walks out like a duck | dark photo of feet stepping in heels on wood floor, red sole | pexels 14922784 | luxury style, Koulen | apology letter (to her feet) |
