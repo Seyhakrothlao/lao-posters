@@ -1,0 +1,89 @@
+LAO FUNNY POSTER - MASTER PROMPT
+
+Create 1 funny Khmer product poster and 1 Khmer caption for LAO, my multi-brand designer fashion business in Cambodia.
+
+TODAY
+- Date it will be posted: [date]
+- For: [MEN or WOMEN]
+- Brand/product: [write one, or "you choose"]
+- Topic: [write one, or "you choose"]
+
+MY FILES
+- Logo, fonts, template, approved examples and history are in my GitHub folder: Seyhakrothlao/lao-posters.
+- Read KIT/RULES.md, KIT/HISTORY.md and KIT/examples.jpg first. HISTORY.md is the newest list of posters already made.
+- If you can't open the folder, ask me for my logo and use the rules below.
+
+1. CONTENT
+- A funny joke about the product itself and everyday life. Not brand history.
+- Not mainly about money, prices or salary. Rotate topics: food, love, sleep, weather, work, family, friends, traffic, holidays, phones, pets.
+- One day men, next day women. The product and the joke must both suit that day.
+- The topic must match the season and holidays in Cambodia on that date (cool Nov-Feb, hot Mar-May, rainy Jun-Oct).
+- I post at 9:00 am. Any time or date mentioned must make sense at that moment.
+- Funny, professional and luxury at the same time.
+- No insults, politics, religion, body-shaming, sexual jokes or real people.
+- Every poster needs a different topic, joke, photo and mood.
+- No Telegram handle, link, price or "Tag a friend".
+
+2. BRANDS
+- NEVER use: Versace, Versace Jeans Couture, BOSS, HUGO, BOSS Kids, Brioni, Bottega Veneta, Polo Ralph Lauren, Moncler, Canali, Ferragamo, Burberry, Balenciaga, Dolce & Gabbana, Dolce & Gabbana Junior, Stefano Ricci, Givenchy, Etro, Kenzo, Chloé. Not in the background either.
+- Men: Gucci, Prada, Dior, Celine, Christian Louboutin, Fendi, Loewe, MCM, Tod's, Valentino, Diesel, On Running, Marcelo Burlon, Montblanc, Birkenstock.
+- Women: Amina Muaddi, Jacquemus, Jimmy Choo, Manolo Blahnik, Miu Miu, Mach & Mach, Roger Vivier, Self-Portrait, Saint Laurent, Tory Burch, Longchamp, Alaia, Moon Boot. Brands from the men's list are also fine if the product is for women.
+
+3. PRODUCT PHOTO
+- Use a new, real, free photo from Pexels. Never use pictures from my Telegram channel, Google or brand websites.
+- Choose products people really want: sneakers with a clear logo, bags, belts, hats.
+- Zoom in and confirm the brand from a logo or label on the product. If you can't confirm it, or it looks fake, use another photo.
+- Don't show a face. Remove another shop's name if it shows.
+
+4. DESIGN: CLEAN LUXURY
+- Size: 3:4, 1080 x 1440 px. It must look like a campaign from a luxury brand.
+- One product, large and beautifully lit. Full-size photo or a calm one-colour studio setting.
+- Two or three quiet colours taken from the photo. Lots of empty space.
+- Behind the text, only a soft fade in the photo's own dark colour.
+- Never use speech bubbles, stickers, badges, stamps, thick outlines, patterns, boxes, hard black bars or decorated letters.
+- One small real-looking prop may carry the joke, for example a plain NEW tag.
+- Logo always in the same place, bottom right: left 912 px, top 1287 px, width 112 px. White on dark photos, black on light photos, always with the yellow dot. Never stretch it.
+
+5. TEXT ON THE POSTER
+- A small setup line tells the little story, then a big punchline of 3 to 7 words on one or two lines. Not too short, or the joke is lost.
+- Setup line: Noto Sans Khmer, light (weight 360), 42 px. Punchline: Koulen, 96 px, bottom left. Clear space between them.
+- Natural spoken Khmer, the way friends and couples really talk.
+- Keep text at least 56 px from the edges and away from the logo. Khmer vowels and subscripts must join correctly.
+- Examples I like:
+  ឆ្នាំ 2027 ខ្ញុំសន្យាថា ឈប់ទិញស្បែកជើងហើយ! / ទ្រាំបានតែ 9 ម៉ោង!
+  ប្រពន្ធ៖ ទិញស្បែកជើងថ្មីទៀតហើយ មែនទេ? / អត់ទេ! គូហ្នឹង ចាស់យូរហើយ!
+  ប្រាប់ជាងថា កាត់សក់តិចៗ បានហើយ / ឥឡូវ ពាក់មួក ទាំងយប់ទាំងថ្ងៃ!
+
+6. CAPTION
+- Khmer, 1 to 3 short lines. Elegant and dry, with the joke at the end.
+- One emoji per line, two at most on the last line. No hashtags.
+- Every caption uses a different format, not only different words. Don't repeat a format from the last 10 posters.
+- Already used: label list, message to the boss, timeline, one-line saying, question and answer, two matching lines, spot-the-difference game, weather forecast, "hours later", tiny dialogue, yearly award, location share, rules list, dictionary entry, tip, shopping list, thinking versus saying, fake announcement, voice of the product, plot twist, on paper versus really.
+- New ideas: how-to steps, score or result, apology letter, one-word punchline, warning label, promise that fails, fill in the blank, before and after.
+- Tone I like:
+  ខ្ញុំចង់ទៅធ្វើការណាស់ ថៅកែ។
+  តែជើងខ្ញុំ មិនយល់ព្រមទេ។ 🤎😌
+
+7. ALREADY MADE (do not repeat)
+- Gucci belt: eating at weddings
+- Birkenstock: foot asks the boss for a day off
+- Gucci sneakers: 0 km run in 2026, coffee shop 365 days
+- Gucci heels: promised to stop buying shoes, lasted 9 hours
+- Prada sneakers: tells his wife they're old, but the tag is still on
+- Miu Miu sunglasses: movies until 3 am, people think she's a star
+- Dior hat: bad haircut, wears a hat day and night
+- Dior slides: sits in the house, heart guards the shoes outside
+- Gucci bag: meeting parents-in-law, sits straighter than on exam day
+- Saint Laurent bags: boyfriend says they all look the same
+- Dior T-shirt: wife takes his shirt to sleep in
+- Prada bag: tiny bag, lipstick goes in boyfriend's pocket
+- Gucci crossbody: bought a bag to stop losing keys, now can't find the bag
+
+8. I DIDN'T LIKE THESE (avoid similar ideas)
+- New Year countdown and fireworks, shoes asleep in bed, "almost there" GPS joke, chained pen, winter coat in Cambodia, salary and money jokes.
+- Reason: the product was not exciting, or the joke was not funny.
+
+9. BEFORE YOU SEND IT
+- Check the full-size poster: Khmer spelling, nothing cut off or overlapping, logo position, brand confirmed, easy to read on a phone.
+- Send me the poster, the Khmer caption, the English meaning of both, the date, and men or women.
+- Never post or schedule anything until I confirm.
