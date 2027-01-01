@@ -16,6 +16,7 @@
 | 2027-01-09 | women | Prada Cahier bag | tiny bag, lipstick goes in boyfriend's pocket | bag on blue satin, text at the top | pexels 21357583 | luxury style, Koulen | voice of the product |
 | 2027-01-10 | men | Gucci crossbody bag | bought a bag to stop losing keys, now can't find the bag | man's torso with bag, garden light | pexels 17087354 | luxury style, Koulen | plot twist |
 | 2027-01-11 | women | Celine canvas and tan leather tote bag | couple at home, new bag's first night: it sleeps on the bed, husband sleeps on the sofa | bag lying on white bed sheets, warm light, dark brown fade | pexels 12753883 | luxury style, Koulen | match result (score) |
+| 2027-01-12 | men | Dior x Air Jordan 1 Low sneakers | coming home late: takes shoes off and sneaks in at 2 am, wife turned the light off and has been waiting since evening | one shoe from behind in the dark, AIR DIOR heel logo, deep green-black | pexels 14773449 | luxury style, Koulen | how-to steps |
 | not used, brand not allowed | men | Balenciaga sweatshirt | weather, 35 degrees | weather app | pexels 6342782 | melting heat and ice | weather forecast |
 | held back (money) | - | Celine, Versace, Louboutin, Prada, Saint Laurent "Salary Lost" | money | receipt, eye chart, stock chart, maths test, movie poster | | plain |  |
 | not used, owner didn't like it | women | Saint Laurent quilted bag | New Year countdown, bag is ready but owner needs 5 more minutes | countdown clock over photo | pexels 12901685 | sparkler light-writing, gold | timeline with clock times |
